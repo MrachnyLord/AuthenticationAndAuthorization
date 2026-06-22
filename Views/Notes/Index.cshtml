@@ -1,0 +1,12 @@
+﻿@model IEnumerable<NotesApp.Models.Note>
+
+<h2>Мої нотатки</h2>
+<a href="/Notes/Create">Додати нову нотатку</a> | <a href="/Account/Logout">Вийти з системи</a>
+<hr />
+
+@foreach (var note in Model)
+{
+    <div style="border: 1px solid #ccc; padding: 10px; margin-bottom: 10px;">
+        <p>@note.Text</p>
+    </div>
+}
